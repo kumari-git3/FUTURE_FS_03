@@ -1,0 +1,3 @@
+console.log(
+  "Restaurant Website Loaded"
+);
